@@ -10,38 +10,41 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
-
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
+Step 1:
+1. Select the new file and select create and theen sketch.
+2. Draw a circle of 220 mm
+3. <img width="1920" height="1080" alt="Screenshot 2026-11-26 213407" src="https://github.com/user-attachments/assets/d3d453c6-1be6-4ef5-9660-91a6d3b7897b" />
+4. now draw a 2 point rectangle of 120mm and 120mm
+5. <img width="1920" height="1080" alt="Screenshot 2026-11-26 213535" src="https://github.com/user-attachments/assets/aa03a576-0140-4254-b529-ec71b9f18a9b" />
+6. trim all unwanted lines
+7. <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fed44fa6-7f86-4ba7-8a23-7c80bc82e3be" />
+8. Then extrude it upto 150mm
+9. <img width="1920" height="1080" alt="Screenshot 2026-11-26 214142" src="https://github.com/user-attachments/assets/90fc3f11-2f36-4b4f-be0d-e7779d8a210f" />
+10. on the top of the circle draw a hole of 20mm and extrude it as a hole till the top
+11. <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9748d045-f2d1-43fe-955b-4edefb13e138" />
+12. Now draw a circle side of the rectangle of 120mm and 40mm.
+13. <img width="1920" height="1080" alt="Screenshot 2026-11-26 221635" src="https://github.com/user-attachments/assets/9bee6775-4e9b-4d0e-b1f3-ce1ff0ab717c" />
+14. Now extrude it upto 40mm and mirror it on the other side
+15. <img width="1920" height="1080" alt="Screenshot 2026-11-26 222001" src="https://github.com/user-attachments/assets/c2454792-0bd5-4c3e-85d5-9bec5eae9cb3" />
 
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
 
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
+
+
+
+
+
+
+
+
 
 ## OUTPUT:
+
+<img width="1920" height="1080" alt="Screenshot 2026-11-26 222001" src="https://github.com/user-attachments/assets/76406e51-7872-45b9-bb92-b7f4228c3484" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-26 222141" src="https://github.com/user-attachments/assets/8dcfbcd7-5fbd-4736-860e-7f966bed858a" />
+
+
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
